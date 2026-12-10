@@ -1,0 +1,6 @@
+{
+  "identifier": "main",
+  "description": "Local desktop project settings and native file pickers",
+  "windows": ["main"],
+  "permissions": ["core:default", "dialog:allow-open", "dialog:allow-save"]
+}

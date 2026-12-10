@@ -1,0 +1,24 @@
+[package]
+name = "project-ssh"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.89"
+
+[dependencies]
+anyhow = "1"
+futures-util = { version = "0.3", default-features = false }
+ignore = "0.4"
+notify = "8"
+openssh-sftp-client = "0.15"
+openssh-sftp-error = "0.5"
+rusqlite = { version = "0.37", features = ["bundled"] }
+serde = { version = "1", features = ["derive"] }
+sha2 = "0.10"
+tokio = { version = "1", features = ["fs", "io-util", "macros", "process", "rt", "signal", "sync", "time"] }
+toml = "0.9"
+uuid = { version = "1", features = ["v4"] }
+walkdir = "2"
+
+[dev-dependencies]
+tempfile = "3"
+

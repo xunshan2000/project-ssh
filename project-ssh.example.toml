@@ -1,0 +1,11 @@
+# Define this alias in your OpenSSH config (see README.md).
+[connections.testing]
+host = "shop-test"
+# ssh_config = 'C:\Users\you\.ssh\config'
+
+[projects.shop]
+local_root = 'E:\code\shop'
+connection = "testing"
+remote_root = "/srv/test/shop"
+exclude = ["vendor/", "node_modules/", "storage/logs/", "*.log"]
+bulk_limit = 100
