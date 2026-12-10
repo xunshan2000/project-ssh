@@ -32,3 +32,7 @@ uv run --no-project --with asyncssh python tests/loopback.py
 ```
 
 开发需 Node.js 22+、近期 Rust stable、MSVC C++ Build Tools 和 WebView2。生产版直接启动可执行文件，不依赖开发服务器。项目、SSH 连接和图标保存在 `%USERPROFILE%\.project-ssh\settings.toml`，SQLite 待同步队列保存在同目录下的 `.project-ssh-state`。从托盘完全退出旧版后，新版首次启动会从 `%LOCALAPPDATA%\dev.projectssh.desktop` 迁移配置和队列，并保留原文件。分享时只需分享 EXE；没有旧配置的用户会看到空白工作区。
+
+## 开源许可
+
+本项目采用 [MIT 许可证](LICENSE)。再分发时须保留版权声明和许可证文本，第三方依赖仍适用各自的许可证。
